@@ -1,9 +1,14 @@
 Takisti
+![image](https://github.com/user-attachments/assets/4925a0f1-5a41-49ea-b2ca-9cf65c6d75ed)
 
 Takistab elektrienergia vooluringis mille tulemus muudub pinge ja voolutugevust.
 ![image](https://github.com/user-attachments/assets/1997a6b5-69ca-4805-9c12-ae4c2c6a22ba)
 
 Jumper juhmed
+![image](https://github.com/user-attachments/assets/3832fd95-ae25-4614-b418-6216cba94144)
+
+![image](https://github.com/user-attachments/assets/0a2c7f32-e9ed-4f43-b19f-59a1d8e42145)
+
 
 Kasutatakse neid komponentide yhendamiseks oma katsetusplaadile.
 ![image](https://github.com/user-attachments/assets/6d72033c-30e3-4928-afeb-ef0abc9e473a)
@@ -60,6 +65,8 @@ vooluring, mis voimaldab teil juhtida koormusele, tavaliselt mootorile.
 
 Patareiyhendus
 
+![image](https://github.com/user-attachments/assets/6e8de426-d34e-4b5c-be00-83042327fafc)
+
 Kasutatakse 9V patarei yhendamiseks toitejuhtmega, mida saab yhendada katsetusplaadile.
 ![image](https://github.com/user-attachments/assets/aa810dda-2d93-4cbf-81bd-1b72d99787f3)
 
@@ -80,15 +87,23 @@ Muudab oma pinget vastavalt komponendi temperatuurile.
 
 Fototakisti
 
+![image](https://github.com/user-attachments/assets/31103fcf-6e9e-4ae2-86af-2ec26206898a)
+
+
 muudab oma takistust vastavalt sellele langeva valguse hulgale.
 ![image](https://github.com/user-attachments/assets/33e4f421-43e0-412c-8ad5-9ca7adbbc988)
 
 Kondensaatorid
 
+![image](https://github.com/user-attachments/assets/e1db5189-5efb-4651-b0be-8a6994bb1021)
+
 need komponendid salvestavad ja vabastavad vooluringis elektrienergiat.
 ![image](https://github.com/user-attachments/assets/306b5a7c-0e8a-4163-98bf-0a1c83076a6e)
 
 Nupp
+
+![image](https://github.com/user-attachments/assets/739318a1-e4c4-41b9-8e07-f4b0cdca138f)
+
 
 hetkellylitid, mis sulgevad vajutamisel vooluringi.
 ![image](https://github.com/user-attachments/assets/21953ab3-5088-4f9f-82e1-7f30c5655e50)
