@@ -45,10 +45,16 @@ kaigukastiga mootor, mis saab poorata ainult 180 kraadi. Seda juhbitakse arduino
 
 Potentsiomeeter
 
+![image](https://github.com/user-attachments/assets/50e2942f-75b6-44a9-a0c9-4b3c0be85e5a)
+
+
 Muutuv takisti kolme tihvtiga. Kaks neist on yhendatud takisti otstega. kolmas liigub yle takista, jagades selle kaheks pooleks.
 ![image](https://github.com/user-attachments/assets/f6e3c984-7b37-4268-857f-a2dd2a520dfa)
 
 Valgusdioodid (LED-id)
+
+![image](https://github.com/user-attachments/assets/de85deef-0044-4212-b93c-866952975cf7)
+
 
 dioodi tyyp, mis syttib, kui elekter sellest labi laheb.
 ![image](https://github.com/user-attachments/assets/23c640b5-d00f-4ca7-ba7d-023ffc3a6600)
